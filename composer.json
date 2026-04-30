@@ -1,0 +1,35 @@
+{
+  "name": "zero-shuai/tiktok-business-api-sdk-php",
+  "description": "PHP client for TikTok Business API generated from the existing SDK surface.",
+  "type": "library",
+  "license": "MIT",
+  "keywords": [
+    "tiktok",
+    "business-api",
+    "sdk",
+    "marketing-api"
+  ],
+  "authors": [
+    {
+      "name": "Zero-Shuai"
+    }
+  ],
+  "require": {
+    "php": ">=8.0",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "TikTok\\BusinessApi\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "TikTok\\BusinessApi\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "php tests/run.php"
+  }
+}
